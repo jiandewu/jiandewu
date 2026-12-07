@@ -14,7 +14,7 @@
 
 | Project | Description |
 | --- | --- |
-| [resplens](https://github.com/jiandewu/resplens) | Reliability-aware AI toolkit for US respiratory surveillance data, with MCP tools and evaluated document retrieval. Reranked hybrid retrieval reaches Recall@5 0.86 on held-out questions (BM25: 0.48). [Case study](https://jiande.is-a.si/projects/resplens/) |
+| [resplens](https://github.com/jiandewu/resplens) | Reliability-aware AI toolkit for US respiratory surveillance data: MCP data tools, document retrieval, a tool-using agent, a fine-tuned 4B agent, and a forecasting benchmark on data as it was published, each evaluated against a plan frozen before the test run. Reranked hybrid retrieval reaches Recall@5 0.86 on held-out questions (BM25: 0.48); the agent solves 20 of 24 held-out tasks with gemma4:31b; LightGBM on real-time data scores 0.71 WIS relative to persistence. [Case study](https://jiande.is-a.si/projects/resplens/) · [Agent run replay](https://jiande.is-a.si/resplens/) |
 | [plugins](plugins/) | Claude Code plugin marketplace and Codex skills for Pandoc paper builds (BibTeX, CSL, DOCX templates), multi-repository Git commits, and weekly work logs. |
 
 ## Forecasting and public health data
